@@ -1,0 +1,13 @@
+# Test results
+test-results/
+playwright-report/
+blob-report/
+
+# Screenshots and videos
+screenshots/
+videos/
+traces/
+
+# Test artifacts
+downloads/
+temp/

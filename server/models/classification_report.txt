@@ -1,0 +1,17 @@
+Training Date: 2025-10-15T22:09:17.817520
+Accuracy: 0.7917
+
+                           precision    recall  f1-score   support
+
+               birds_call       0.85      0.65      0.73        17
+          insects_ambient       1.00      0.88      0.93        16
+       insects_repetitive       1.00      1.00      1.00        17
+       mammals_aggressive       1.00      0.60      0.75        10
+            mammals_alert       0.70      1.00      0.82        16
+          mammals_ambient       1.00      0.33      0.50        15
+mammals_distress_physical       0.71      1.00      0.83        17
+   mammals_distress_vocal       0.50      0.75      0.60        12
+
+                 accuracy                           0.79       120
+                macro avg       0.84      0.78      0.77       120
+             weighted avg       0.85      0.79      0.78       120

@@ -1,0 +1,719 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\playwright.config.ts",
+    "rootDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\global-setup.ts",
+    "globalTeardown": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Mobile Chrome",
+        "name": "Mobile Chrome",
+        "testDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Mobile Safari",
+        "name": "Mobile Safari",
+        "testDir": "C:/Users/Hp/Desktop/Wildlife/wildlife-monitoring/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 4,
+    "webServer": {
+      "command": "npm run dev",
+      "url": "http://localhost:3000",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "dashboard.spec.ts",
+      "file": "dashboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Dashboard Page",
+          "file": "dashboard.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should display dashboard elements after authentication",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3871,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:22.415Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-00747-ements-after-authentication-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-93d794222b81d7fbc423",
+              "file": "dashboard.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "should allow user to search for locations",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3943,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:22.458Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-c73f7-ser-to-search-for-locations-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-3651f33ff8060088cc15",
+              "file": "dashboard.spec.ts",
+              "line": 26,
+              "column": 7
+            },
+            {
+              "title": "should be responsive on mobile devices",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 9518,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  getByRole('button', { name: /menu/i })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: /menu/i })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  getByRole('button', { name: /menu/i })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: /menu/i })\u001b[22m\n\n    at C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts:50:50",
+                        "location": {
+                          "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts",
+                          "column": 50,
+                          "line": 50
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 48 |\u001b[39m     \n \u001b[90m 49 |\u001b[39m     \u001b[90m// Mobile menu should be available\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 50 |\u001b[39m     \u001b[36mawait\u001b[39m expect(dashboardPage\u001b[33m.\u001b[39mmobileMenuButton)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 51 |\u001b[39m     \n \u001b[90m 52 |\u001b[39m     \u001b[36mawait\u001b[39m dashboardPage\u001b[33m.\u001b[39mtoggleMobileMenu()\u001b[33m;\u001b[39m\n \u001b[90m 53 |\u001b[39m     \u001b[36mawait\u001b[39m dashboardPage\u001b[33m.\u001b[39mverifyNavigationMenu()\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts",
+                            "column": 50,
+                            "line": 50
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  getByRole('button', { name: /menu/i })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: /menu/i })\u001b[22m\n\n\n\u001b[0m \u001b[90m 48 |\u001b[39m     \n \u001b[90m 49 |\u001b[39m     \u001b[90m// Mobile menu should be available\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 50 |\u001b[39m     \u001b[36mawait\u001b[39m expect(dashboardPage\u001b[33m.\u001b[39mmobileMenuButton)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 51 |\u001b[39m     \n \u001b[90m 52 |\u001b[39m     \u001b[36mawait\u001b[39m dashboardPage\u001b[33m.\u001b[39mtoggleMobileMenu()\u001b[33m;\u001b[39m\n \u001b[90m 53 |\u001b[39m     \u001b[36mawait\u001b[39m dashboardPage\u001b[33m.\u001b[39mverifyNavigationMenu()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts:50:50\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:22.438Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts",
+                        "column": 50,
+                        "line": 50
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-00dc9831f0e84a77eb90",
+              "file": "dashboard.spec.ts",
+              "line": 46,
+              "column": 7
+            },
+            {
+              "title": "should display wildlife activity information",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 9473,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  locator('[data-testid=\"wildlife-activity\"]')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"wildlife-activity\"]')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  locator('[data-testid=\"wildlife-activity\"]')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"wildlife-activity\"]')\u001b[22m\n\n    at DashboardPage.verifyWildlifeActivity (C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts:73:41)\n    at C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts:59:25",
+                        "location": {
+                          "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts",
+                          "column": 41,
+                          "line": 73
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mpage-objects\\dashboard-page.ts:73\n\n\u001b[0m \u001b[90m 71 |\u001b[39m\n \u001b[90m 72 |\u001b[39m   \u001b[36masync\u001b[39m verifyWildlifeActivity() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 73 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mwildlifeActivity)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 74 |\u001b[39m   }\n \u001b[90m 75 |\u001b[39m\n \u001b[90m 76 |\u001b[39m   \u001b[36masync\u001b[39m verifyAlertsSection() {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts",
+                            "column": 41,
+                            "line": 73
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  locator('[data-testid=\"wildlife-activity\"]')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"wildlife-activity\"]')\u001b[22m\n\n\n\u001b[90m   at \u001b[39mpage-objects\\dashboard-page.ts:73\n\n\u001b[0m \u001b[90m 71 |\u001b[39m\n \u001b[90m 72 |\u001b[39m   \u001b[36masync\u001b[39m verifyWildlifeActivity() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 73 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mwildlifeActivity)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 74 |\u001b[39m   }\n \u001b[90m 75 |\u001b[39m\n \u001b[90m 76 |\u001b[39m   \u001b[36masync\u001b[39m verifyAlertsSection() {\u001b[0m\n\u001b[2m    at DashboardPage.verifyWildlifeActivity (C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts:73:41)\u001b[22m\n\u001b[2m    at C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts:59:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:22.553Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts",
+                        "column": 41,
+                        "line": 73
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-4337fdfce560e2b1885d",
+              "file": "dashboard.spec.ts",
+              "line": 58,
+              "column": 7
+            },
+            {
+              "title": "should show alerts section",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7981,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  locator('[data-testid=\"alerts-section\"]')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"alerts-section\"]')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  locator('[data-testid=\"alerts-section\"]')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"alerts-section\"]')\u001b[22m\n\n    at DashboardPage.verifyAlertsSection (C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts:77:38)\n    at C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts:63:25",
+                        "location": {
+                          "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts",
+                          "column": 38,
+                          "line": 77
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mpage-objects\\dashboard-page.ts:77\n\n\u001b[0m \u001b[90m 75 |\u001b[39m\n \u001b[90m 76 |\u001b[39m   \u001b[36masync\u001b[39m verifyAlertsSection() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39malertsSection)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m   }\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m   \u001b[36masync\u001b[39m clickOnMapLocation(x\u001b[33m:\u001b[39m number\u001b[33m,\u001b[39m y\u001b[33m:\u001b[39m number) {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts",
+                            "column": 38,
+                            "line": 77
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  locator('[data-testid=\"alerts-section\"]')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-testid=\"alerts-section\"]')\u001b[22m\n\n\n\u001b[90m   at \u001b[39mpage-objects\\dashboard-page.ts:77\n\n\u001b[0m \u001b[90m 75 |\u001b[39m\n \u001b[90m 76 |\u001b[39m   \u001b[36masync\u001b[39m verifyAlertsSection() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39malertsSection)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m   }\n \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m   \u001b[36masync\u001b[39m clickOnMapLocation(x\u001b[33m:\u001b[39m number\u001b[33m,\u001b[39m y\u001b[33m:\u001b[39m number) {\u001b[0m\n\u001b[2m    at DashboardPage.verifyAlertsSection (C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts:77:38)\u001b[22m\n\u001b[2m    at C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\dashboard.spec.ts:63:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:26.974Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-show-alerts-section-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-show-alerts-section-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-show-alerts-section-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-show-alerts-section-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\tests\\page-objects\\dashboard-page.ts",
+                        "column": 38,
+                        "line": 77
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-68a45860d247b5bf9b11",
+              "file": "dashboard.spec.ts",
+              "line": 62,
+              "column": 7
+            },
+            {
+              "title": "should handle map interactions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2419,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:27.123Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-handle-map-interactions-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-ac0258ae924bddce5fa0",
+              "file": "dashboard.spec.ts",
+              "line": 66,
+              "column": 7
+            },
+            {
+              "title": "should handle geolocation features",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3011,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:30.357Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-handle-geolocation-features-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-65d935916997d6123118",
+              "file": "dashboard.spec.ts",
+              "line": 110,
+              "column": 7
+            },
+            {
+              "title": "should maintain state during navigation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 5257,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:35.727Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-2b34b-ain-state-during-navigation-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-fd4ed610926f5b455103",
+              "file": "dashboard.spec.ts",
+              "line": 118,
+              "column": 7
+            },
+            {
+              "title": "should handle offline scenarios",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 2919,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:36.071Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-handle-offline-scenarios-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-227676dc1a4640c4c05e",
+              "file": "dashboard.spec.ts",
+              "line": 129,
+              "column": 7
+            },
+            {
+              "title": "should display emergency contact information",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3017,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:34.562Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-s-b31d0-ergency-contact-information-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-3c5de51ca1fa11490147",
+              "file": "dashboard.spec.ts",
+              "line": 140,
+              "column": 7
+            },
+            {
+              "title": "should handle different user roles",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7289,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-26T06:52:38.598Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Hp\\Desktop\\Wildlife\\wildlife-monitoring\\test-results\\dashboard-Dashboard-Page-should-handle-different-user-roles-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90cda532ab82d274b30b-5e6a9006b14ce9341be3",
+              "file": "dashboard.spec.ts",
+              "line": 148,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-26T06:52:19.524Z",
+    "duration": 27790.050000000003,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

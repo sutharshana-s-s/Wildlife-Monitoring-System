@@ -1,0 +1,234 @@
+<testsuites id="" name="" tests="11" failures="3" skipped="0" errors="0" time="27.790050000000004">
+<testsuite name="dashboard.spec.ts" timestamp="2025-09-26T06:52:20.952Z" hostname="chromium" tests="11" failures="3" skipped="0" time="58.698" errors="0">
+<testcase name="Dashboard Page › should display dashboard elements after authentication" classname="dashboard.spec.ts" time="3.871">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-s-00747-ements-after-authentication-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should allow user to search for locations" classname="dashboard.spec.ts" time="3.943">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-s-c73f7-ser-to-search-for-locations-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should be responsive on mobile devices" classname="dashboard.spec.ts" time="9.518">
+<failure message="dashboard.spec.ts:46:7 should be responsive on mobile devices" type="FAILURE">
+<![CDATA[  [chromium] › dashboard.spec.ts:46:7 › Dashboard Page › should be responsive on mobile devices ────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByRole('button', { name: /menu/i })
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('button', { name: /menu/i })
+
+
+      48 |     
+      49 |     // Mobile menu should be available
+    > 50 |     await expect(dashboardPage.mobileMenuButton).toBeVisible();
+         |                                                  ^
+      51 |     
+      52 |     await dashboardPage.toggleMobileMenu();
+      53 |     await dashboardPage.verifyNavigationMenu();
+        at C:\Users\Hp\Desktop\Wildlife\wildlife-monitoring\tests\dashboard.spec.ts:50:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\video.webm]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\error-context.md]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-s-25f9b-esponsive-on-mobile-devices-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should display wildlife activity information" classname="dashboard.spec.ts" time="9.473">
+<failure message="dashboard.spec.ts:58:7 should display wildlife activity information" type="FAILURE">
+<![CDATA[  [chromium] › dashboard.spec.ts:58:7 › Dashboard Page › should display wildlife activity information 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('[data-testid="wildlife-activity"]')
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('[data-testid="wildlife-activity"]')
+
+
+       at page-objects\dashboard-page.ts:73
+
+      71 |
+      72 |   async verifyWildlifeActivity() {
+    > 73 |     await expect(this.wildlifeActivity).toBeVisible();
+         |                                         ^
+      74 |   }
+      75 |
+      76 |   async verifyAlertsSection() {
+        at DashboardPage.verifyWildlifeActivity (C:\Users\Hp\Desktop\Wildlife\wildlife-monitoring\tests\page-objects\dashboard-page.ts:73:41)
+        at C:\Users\Hp\Desktop\Wildlife\wildlife-monitoring\tests\dashboard.spec.ts:59:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\video.webm]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\error-context.md]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-s-bdef5-ldlife-activity-information-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should show alerts section" classname="dashboard.spec.ts" time="7.981">
+<failure message="dashboard.spec.ts:62:7 should show alerts section" type="FAILURE">
+<![CDATA[  [chromium] › dashboard.spec.ts:62:7 › Dashboard Page › should show alerts section ────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('[data-testid="alerts-section"]')
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('[data-testid="alerts-section"]')
+
+
+       at page-objects\dashboard-page.ts:77
+
+      75 |
+      76 |   async verifyAlertsSection() {
+    > 77 |     await expect(this.alertsSection).toBeVisible();
+         |                                      ^
+      78 |   }
+      79 |
+      80 |   async clickOnMapLocation(x: number, y: number) {
+        at DashboardPage.verifyAlertsSection (C:\Users\Hp\Desktop\Wildlife\wildlife-monitoring\tests\page-objects\dashboard-page.ts:77:38)
+        at C:\Users\Hp\Desktop\Wildlife\wildlife-monitoring\tests\dashboard.spec.ts:63:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-should-show-alerts-section-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-should-show-alerts-section-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\dashboard-Dashboard-Page-should-show-alerts-section-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-Page-should-show-alerts-section-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\dashboard-Dashboard-Page-should-show-alerts-section-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-should-show-alerts-section-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-should-show-alerts-section-chromium\video.webm]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-should-show-alerts-section-chromium\error-context.md]]
+
+[[ATTACHMENT|dashboard-Dashboard-Page-should-show-alerts-section-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should handle map interactions" classname="dashboard.spec.ts" time="2.419">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-should-handle-map-interactions-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should handle geolocation features" classname="dashboard.spec.ts" time="3.011">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-should-handle-geolocation-features-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should maintain state during navigation" classname="dashboard.spec.ts" time="5.257">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-s-2b34b-ain-state-during-navigation-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should handle offline scenarios" classname="dashboard.spec.ts" time="2.919">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-should-handle-offline-scenarios-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should display emergency contact information" classname="dashboard.spec.ts" time="3.017">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-s-b31d0-ergency-contact-information-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Dashboard Page › should handle different user roles" classname="dashboard.spec.ts" time="7.289">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|dashboard-Dashboard-Page-should-handle-different-user-roles-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

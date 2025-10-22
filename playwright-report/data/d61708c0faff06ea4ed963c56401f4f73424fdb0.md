@@ -1,0 +1,120 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]:
+          - img [ref=e7]
+          - generic [ref=e9]:
+            - heading "Bandipur Wildlife Monitor" [level=1] [ref=e10]
+            - paragraph [ref=e11]: Government of Karnataka • Forest Department
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - img [ref=e14]
+            - generic [ref=e18]: Connected
+          - generic [ref=e19]: "Last update: 12:22:33 PM"
+          - generic [ref=e20]: ranger
+          - button [ref=e21]:
+            - img
+          - button [ref=e22]:
+            - img
+    - generic [ref=e23]:
+      - complementary [ref=e24]:
+        - navigation [ref=e25]:
+          - button "Real-Time Analytics" [ref=e26]:
+            - img
+            - text: Real-Time Analytics
+          - button "Animal Search & Audio" [ref=e27]:
+            - img
+            - text: Animal Search & Audio
+          - button "Audio Classification" [ref=e28]:
+            - img
+            - text: Audio Classification
+          - button "Real-Time Detection" [ref=e29]:
+            - img
+            - text: Real-Time Detection
+          - button "Live Bandipur Map" [ref=e30]:
+            - img
+            - text: Live Bandipur Map
+          - button "Alert Management" [ref=e31]:
+            - img
+            - text: Alert Management
+      - main [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - heading "Advanced Animal Audio Analysis" [level=2] [ref=e35]
+            - paragraph [ref=e36]: AI-powered wildlife audio analysis with real-time spectral data and behavioral pattern recognition
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - generic [ref=e40]:
+                - img [ref=e41]
+                - generic [ref=e44]: Search Animals
+              - generic [ref=e45]:
+                - generic [ref=e46]:
+                  - generic [ref=e47]: Text Search
+                  - textbox "Search by name or scientific name..." [ref=e48]
+                - generic [ref=e49]:
+                  - generic [ref=e50]: Select Animal
+                  - combobox [ref=e51]:
+                    - generic: Choose an animal...
+                    - img
+            - generic [ref=e52]:
+              - generic [ref=e54]: Species Database
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]: "6"
+                  - generic [ref=e59]: Species Tracked
+                - generic [ref=e60]:
+                  - generic [ref=e61]: "18"
+                  - generic [ref=e62]: Audio Samples
+                - generic [ref=e63]:
+                  - generic [ref=e64]: 98.7%
+                  - generic [ref=e65]: AI Accuracy
+                - generic [ref=e66]:
+                  - generic [ref=e67]: 24/7
+                  - generic [ref=e68]: Monitoring
+            - generic [ref=e69]:
+              - generic [ref=e71]:
+                - img [ref=e72]
+                - generic [ref=e74]: Live Audio Analysis
+              - generic [ref=e76]:
+                - img [ref=e77]
+                - generic [ref=e81]: Play audio to see analysis
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]: Available Wildlife Species
+              - generic [ref=e85]: Click on any species to view their audio clips and behavioral analysis
+            - generic [ref=e87]:
+              - generic [ref=e88] [cursor=pointer]:
+                - generic [ref=e89] [cursor=pointer]: Bengal Tiger
+                - generic [ref=e90] [cursor=pointer]: Panthera tigris tigris
+                - generic [ref=e91] [cursor=pointer]: 4 audio samples available
+              - generic [ref=e92] [cursor=pointer]:
+                - generic [ref=e93] [cursor=pointer]: Asian Elephant
+                - generic [ref=e94] [cursor=pointer]: Elephas maximus
+                - generic [ref=e95] [cursor=pointer]: 4 audio samples available
+              - generic [ref=e96] [cursor=pointer]:
+                - generic [ref=e97] [cursor=pointer]: Indian Leopard
+                - generic [ref=e98] [cursor=pointer]: Panthera pardus fusca
+                - generic [ref=e99] [cursor=pointer]: 3 audio samples available
+              - generic [ref=e100] [cursor=pointer]:
+                - generic [ref=e101] [cursor=pointer]: Indian Gaur
+                - generic [ref=e102] [cursor=pointer]: Bos gaurus
+                - generic [ref=e103] [cursor=pointer]: 3 audio samples available
+              - generic [ref=e104] [cursor=pointer]:
+                - generic [ref=e105] [cursor=pointer]: Sloth Bear
+                - generic [ref=e106] [cursor=pointer]: Melursus ursinus
+                - generic [ref=e107] [cursor=pointer]: 2 audio samples available
+              - generic [ref=e108] [cursor=pointer]:
+                - generic [ref=e109] [cursor=pointer]: Indian Wild Dog (Dhole)
+                - generic [ref=e110] [cursor=pointer]: Cuon alpinus
+                - generic [ref=e111] [cursor=pointer]: 2 audio samples available
+  - alert [ref=e112]
+  - generic [ref=e115] [cursor=pointer]:
+    - img [ref=e116] [cursor=pointer]
+    - generic [ref=e118] [cursor=pointer]: 1 error
+    - button "Hide Errors" [ref=e119] [cursor=pointer]:
+      - img [ref=e120] [cursor=pointer]
+```
